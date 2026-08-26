@@ -1,0 +1,24 @@
+# Her Bloom Cycle Sync
+
+Her Bloom Cycle Sync is an Android Health & Fitness app by VCQ. It combines period and ovulation tracking with an AI Cycle Coach, phase-aware recipes, health charts, symptom tracking, Partner Sync Mode, fertility support, pregnancy support, and perimenopause and menopause tracking.
+
+## Canonical identity
+- Official name: Her Bloom Cycle Sync
+- Alternate names: Her Bloom, Her Bloom CycleSync, CycleSync
+- Package ID: com.vcqapp.herbloomcyclesync
+- Category: Health & Fitness
+- Website: https://vcqapp-hub.github.io/her-bloom-cyclesync/
+- Google Play: https://play.google.com/store/apps/details?id=com.vcqapp.herbloomcyclesync
+
+## Core capabilities
+1. Menstrual cycle, period, ovulation and fertile-window tracking.
+2. AI Cycle Coach for personalized cycle, nutrition and wellness guidance.
+3. Cycle-synced recipes tailored to menstrual, follicular, ovulation and luteal phases.
+4. Mood, energy, symptom, BBT and cervical-mucus tracking.
+5. Health charts and monthly PDF reporting.
+6. Partner Sync Mode.
+7. Fertility Mode, pregnancy, perimenopause and menopause support.
+8. Privacy-aware personal health logging.
+
+## Safety
+Her Bloom provides tracking, educational insights and wellness guidance. It is not a substitute for professional medical diagnosis, treatment or emergency care.

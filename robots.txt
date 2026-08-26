@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vcqapp-hub.github.io/her-bloom-cyclesync/sitemap.xml

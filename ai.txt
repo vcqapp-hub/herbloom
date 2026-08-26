@@ -1,0 +1,7 @@
+App: Her Bloom Cycle Sync
+Package: com.vcqapp.herbloomcyclesync
+Category: Health & Fitness
+Primary topics: period tracker, menstrual cycle tracker, ovulation calculator, fertility tracking, AI cycle coach, cycle-synced nutrition, partner mode, pregnancy, perimenopause, menopause.
+Canonical website: https://vcqapp-hub.github.io/her-bloom-cyclesync/
+Google Play: https://play.google.com/store/apps/details?id=com.vcqapp.herbloomcyclesync
+Publisher: VCQ

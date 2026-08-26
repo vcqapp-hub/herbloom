@@ -27,3 +27,9 @@ AFTER PUBLISHING
 - Submit sitemap.xml in Google Search Console.
 - Request indexing for the homepage.
 - Keep the app name, package ID and website URLs consistent.
+
+
+V2 HERO FIX
+- The supplied hero artwork is displayed at its full intrinsic aspect ratio.
+- No object-fit cover, crop, fixed-height frame, or square crop is applied.
+- The hero is full-width below the centered introduction.

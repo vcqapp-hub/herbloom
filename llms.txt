@@ -22,3 +22,6 @@ Her Bloom Cycle Sync is an Android Health & Fitness app by VCQ. It combines peri
 
 ## Safety
 Her Bloom provides tracking, educational insights and wellness guidance. It is not a substitute for professional medical diagnosis, treatment or emergency care.
+
+## Research Blog Guides
+- [Stop Guessing: How to Finally Master Your Luteal Phase Energy Shifts](https://vcqapp-hub.github.io/herbloom/blog/herbloom-stop-guessing-how-to-finally-master-your-luteal-phase-energy-shi.html): Tired of feeling like a stranger to your own body? Discover the science behind luteal phase fatigue and how to sync your life with your hormonal rhythm.

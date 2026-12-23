@@ -166,3 +166,10 @@ Summary: Free interactive web tool / comparison page for Her Bloom Cycle Sync.
 ### Her Bloom Cycle Sync — Her Bloom Vs Flo
 URL: https://vcqapp-hub.github.io/herbloom/tools/her-bloom-vs-flo.html
 Summary: Free interactive web tool / comparison page for Her Bloom Cycle Sync.
+
+### Why Your Workouts Feel Like You're Wearing Bricks in the Luteal Phase
+URL: https://vcqapp-hub.github.io/herbloom/blog/herbloom-why-your-workouts-feel-like-you-re-wearing-bricks-in-the-luteal-.html
+Summary: Stop blaming yourself for luteal fatigue. Discover the science of why your energy shifts and how cycle-synced nutrition can finally help you feel human again.
+  - Luteal phase fatigue is driven by a rise in progesterone and a slight increase in core body temperature, which elevates your heart rate even at rest.
+  - Salty snacks aren't just cravings; they can help replenish sodium lost through hormonal shifts, supporting fluid balance and calming the nervous system.
+  - Replacing high-intensity interval training with strength-focused, low-impact movement during the late luteal phase prevents the 'burnout' feeling.
